@@ -1,0 +1,7 @@
+*.pkl
+*.pt
+*.safetensors
+checkpoints/
+train*.py
+*.ipynb
+__pycache__/
